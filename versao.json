@@ -1,6 +1,6 @@
 {
-  "codigo": 108,
-  "versao": "1.8",
-  "sha256": "31d151bbf70b3c605561f7e4603618fc19a6fafedb2534dc4e09e872cc0305a7",
-  "novidades": "O app agora avisa quando há versão nova e atualiza com um toque."
+  "codigo": 109,
+  "versao": "1.9",
+  "sha256": "ef30db5d5888ec1c756743dace4dba5ebcda00c6eae32ce3c03512bf63a79fc8",
+  "novidades": "Teste do botão de atualizar."
 }
