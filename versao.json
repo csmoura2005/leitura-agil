@@ -1,6 +1,6 @@
 {
-  "codigo": 10904,
-  "versao": "1.9.4",
-  "sha256": "2c18c2aa175e17a01b386dfba1444cbcc95b283339a4568e64c7b83068d05845",
-  "novidades": "Novo: Leitura de livros, com botão próprio na barra de baixo. Abra um livro em PDF e o app separa os capítulos. No guia e em Palavra por palavra, há uma pequena pausa a cada frase e uma maior quando muda quem está falando. Os treinos também ganharam 70 trechos de clássicos da literatura. Para separar os capítulos de um livro que você já guardou, abra o arquivo de novo."
+  "codigo": 10905,
+  "versao": "1.9.5",
+  "sha256": "9ea7b344b291e8ec852a170a651a15e478078218a2fcaaef1fdd3c69ab9aca1d",
+  "novidades": "A leitura dos seus livros agora vale XP: 1 a cada 20 palavras lidas, até 500 por dia. E os treinos aparecem em ordem, do 1 ao 10."
 }
