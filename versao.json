@@ -1,6 +1,6 @@
 {
-  "codigo": 10903,
-  "versao": "1.9.3",
-  "sha256": "e026c12dd62f769c2dafa8b2a70f98a76600c9597eafc199ea2c903f310a6b92",
-  "novidades": "Em Meus textos, leia até onde quiser, sem perguntas: o app emenda uma parte na outra e guarda o ponto onde você parou. Em Palavra por palavra, escolha ver 1, 2 ou 3 palavras por vez."
+  "codigo": 10904,
+  "versao": "1.9.4",
+  "sha256": "2c18c2aa175e17a01b386dfba1444cbcc95b283339a4568e64c7b83068d05845",
+  "novidades": "Novo: Leitura de livros, com botão próprio na barra de baixo. Abra um livro em PDF e o app separa os capítulos. No guia e em Palavra por palavra, há uma pequena pausa a cada frase e uma maior quando muda quem está falando. Os treinos também ganharam 70 trechos de clássicos da literatura. Para separar os capítulos de um livro que você já guardou, abra o arquivo de novo."
 }
