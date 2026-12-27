@@ -1,6 +1,6 @@
 {
-  "codigo": 10902,
-  "versao": "1.9.2",
-  "sha256": "f3f5d323aed5d7565a50aaaff857568c0bb3b03bf416a0521955ed99c602dce5",
-  "novidades": "Livros inteiros em Meus textos: abra um PDF com até 1.000 páginas e use Ler direto para seguir de uma parte para a outra. Ao guardar, o app pergunta se a obra é de domínio público ou se você tem o livro."
+  "codigo": 10903,
+  "versao": "1.9.3",
+  "sha256": "e026c12dd62f769c2dafa8b2a70f98a76600c9597eafc199ea2c903f310a6b92",
+  "novidades": "Em Meus textos, leia até onde quiser, sem perguntas: o app emenda uma parte na outra e guarda o ponto onde você parou. Em Palavra por palavra, escolha ver 1, 2 ou 3 palavras por vez."
 }
